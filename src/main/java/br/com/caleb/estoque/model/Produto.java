@@ -1,4 +1,3 @@
-
 package br.com.caleb.estoque.model;
 
 import java.math.BigDecimal;

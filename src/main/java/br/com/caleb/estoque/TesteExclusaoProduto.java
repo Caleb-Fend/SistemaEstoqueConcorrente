@@ -1,7 +1,6 @@
 package br.com.caleb.estoque;
 
 import br.com.caleb.estoque.dao.ProdutoDAO;
-
 import java.sql.SQLException;
 
 public class TesteExclusaoProduto {
