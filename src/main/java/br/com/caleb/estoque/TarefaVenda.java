@@ -20,22 +20,25 @@ public class TarefaVenda implements Runnable {
         MovimentacaoService service = new MovimentacaoService();
 
         try {
-            System.out.println(usuario + " tentando vender "
-                    + quantidade + " unidades.");
+            System.out.println("[Thread " + usuario + "] Iniciando operação de venda.");
+
+            System.out.println("[Thread " + usuario + "] Tentando vender "
+                    + quantidade + " unidades do produto " + produtoId + ".");
 
             boolean sucesso = service.registrarVenda(
                     produtoId, quantidade
             );
 
             if (sucesso) {
-                System.out.println(usuario + ": venda realizada!");
+                System.out.println("[Thread " + usuario + "] Venda realizada com sucesso!");
             } else {
-                System.out.println(usuario + ": venda recusada. Estoque insuficiente ou produto inexistente.");
+                System.out.println("[Thread " + usuario
+                        + "] Venda recusada: estoque insuficiente ou produto inexistente.");
             }
 
         } catch (Exception e) {
-            System.out.println(usuario + ": erro na operação: "
-                    + e.getMessage());
+            System.out.println("[Thread " + usuario
+                    + "] Erro na operação: " + e.getMessage());
         }
     }
 }
