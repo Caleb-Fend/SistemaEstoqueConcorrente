@@ -1,3 +1,12 @@
+/**
+ * Representa uma movimentação realizada no estoque.
+ *
+ * Armazena informações sobre o produto movimentado,
+ * tipo de operação (ENTRADA ou VENDA), quantidade,
+ * identificador e data da movimentação.
+ *
+ * É utilizada para representar os registros do histórico de estoque.
+ */
 package br.com.caleb.estoque.model;
 
 import java.time.LocalDateTime;

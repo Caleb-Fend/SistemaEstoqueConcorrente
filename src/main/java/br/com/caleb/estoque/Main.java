@@ -1,4 +1,17 @@
-
+/**
+ * Classe principal da aplicação e ponto de entrada do sistema.
+ *
+ * Apresenta o menu interativo, recebe os dados informados
+ * pelo usuário e direciona as solicitações para as classes
+ * responsáveis por executar cada funcionalidade.
+ *
+ * Disponibiliza operações de cadastro, consulta, atualização,
+ * exclusão, entrada, venda, simulação de vendas concorrentes
+ * e consulta do histórico de movimentações.
+ *
+ * Também realiza a criação e inicialização das Threads
+ * utilizadas na simulação de vendas simultâneas.
+ */
 package br.com.caleb.estoque;
 
 import br.com.caleb.estoque.dao.ProdutoDAO;

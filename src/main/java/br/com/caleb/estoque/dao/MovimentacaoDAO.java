@@ -1,3 +1,14 @@
+/**
+ * Responsável pelo acesso aos registros de movimentação
+ * armazenados no banco de dados.
+ *
+ * Permite consultar o histórico de entradas e vendas,
+ * utilizando INNER JOIN com a tabela produto para recuperar
+ * também o nome do produto relacionado à movimentação.
+ *
+ * Organiza os registros pela data da movimentação,
+ * apresentando os mais recentes primeiro.
+ */
 package br.com.caleb.estoque.dao;
 
 import br.com.caleb.estoque.database.Conexao;

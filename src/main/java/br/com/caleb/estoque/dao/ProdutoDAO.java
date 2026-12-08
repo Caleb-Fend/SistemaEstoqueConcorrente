@@ -1,3 +1,16 @@
+/**
+ * Responsável pelo acesso e manipulação dos dados dos produtos
+ * no banco de dados PostgreSQL.
+ *
+ * Implementa as operações CRUD:
+ * - Create: cadastrar produtos.
+ * - Read: listar produtos.
+ * - Update: atualizar informações.
+ * - Delete: excluir produtos.
+ *
+ * Utiliza JDBC, PreparedStatement e ResultSet para executar
+ * comandos SQL e recuperar informações do banco.
+ */
 package br.com.caleb.estoque.dao;
 
 import br.com.caleb.estoque.database.Conexao;

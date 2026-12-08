@@ -1,3 +1,14 @@
+/**
+ * Responsável por estabelecer a conexão entre a aplicação Java
+ * e o banco de dados PostgreSQL utilizando JDBC.
+ *
+ * Obtém as credenciais por meio de variáveis de ambiente
+ * (DB_USER e DB_PASSWORD), evitando deixar dados sensíveis
+ * diretamente no código.
+ *
+ * Disponibiliza o método conectar() para as classes que
+ * precisam executar operações no banco de dados.
+ */
 package br.com.caleb.estoque.database;
 import java.sql.Connection;
 import java.sql.DriverManager;

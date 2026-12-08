@@ -1,3 +1,18 @@
+/**
+ * Representa uma tarefa de venda que pode ser executada
+ * por uma Thread independente.
+ *
+ * Implementa a interface Runnable e recebe o identificador
+ * do produto, a quantidade solicitada e a identificação
+ * do usuário responsável pela operação.
+ *
+ * No método run(), executa a tentativa de venda por meio
+ * da classe MovimentacaoService e apresenta o resultado
+ * da operação no console.
+ *
+ * Permite simular vendas simultâneas para demonstrar
+ * o funcionamento da concorrência no sistema.
+ */
 package br.com.caleb.estoque;
 
 import br.com.caleb.estoque.service.MovimentacaoService;

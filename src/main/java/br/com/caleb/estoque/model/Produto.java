@@ -1,3 +1,12 @@
+/**
+ * Representa um produto cadastrado no sistema de estoque.
+ *
+ * Armazena informações como identificador, nome, descrição,
+ * preço e quantidade disponível.
+ *
+ * Possui construtores, getters, setters e toString()
+ * para facilitar a criação, manipulação e visualização dos produtos.
+ */
 package br.com.caleb.estoque.model;
 
 import java.math.BigDecimal;

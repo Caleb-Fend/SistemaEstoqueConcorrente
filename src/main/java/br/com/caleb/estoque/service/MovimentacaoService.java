@@ -1,3 +1,19 @@
+/**
+ * Responsável por executar as regras de negócio relacionadas
+ * às movimentações do estoque.
+ *
+ * Implementa o registro de entradas e vendas de produtos,
+ * atualizando a quantidade disponível e registrando cada
+ * operação na tabela de movimentações.
+ *
+ * Utiliza transações JDBC com commit() e rollback()
+ * para garantir que a atualização do estoque e o registro
+ * da movimentação sejam confirmados ou desfeitos em conjunto.
+ *
+ * Nas vendas, utiliza uma condição SQL para impedir que
+ * a quantidade em estoque fique negativa, garantindo
+ * consistência mesmo com operações concorrentes.
+ */
 package br.com.caleb.estoque.service;
 
 import br.com.caleb.estoque.database.Conexao;
